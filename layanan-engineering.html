@@ -19,6 +19,8 @@
         href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
         rel="stylesheet" />
 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
     <script>
         tailwind.config = {
             theme: {
@@ -234,94 +236,120 @@
     <!-- ===================================================================== -->
     <!-- STICKY HEADER DENGAN LOGO RESMI PT. SAHABAT SEJAHTERA TEHNIK          -->
     <!-- ===================================================================== -->
-    <header class="fixed top-3 left-0 right-0 z-40 px-3 sm:px-6 pointer-events-none">
-        <nav
-            class="max-w-7xl mx-auto glass-panel rounded-2xl px-4 py-2.5 sm:px-6 flex items-center justify-between gap-3 pointer-events-auto border-slate-700/60">
-            <!-- Brand Identity with Official LOGO-SASET.png -->
-            <a href="#hero" class="flex items-center gap-3.5 group min-w-0">
-                <div
-                    class="bg-white rounded-xl px-2.5 py-1.5 border border-slate-200/90 shadow-md flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-105">
-                    <img src="images/LOGO-SASET.png" alt="Logo PT. Sahabat Sejahtera Tehnik"
-                        class="h-8 sm:h-9 w-auto object-contain"
-                        onerror="this.onerror=null;this.src='https://placehold.co/120x48/ffffff/ea580c?text=SASET';" />
-                </div>
-                <div class="truncate">
+    <!-- Top Bar / Header Utama (Seragam dengan index.html & solusi-teknologi.html) -->
+    <header class="bg-slate-900 text-white sticky top-0 z-50 shadow-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20 gap-3">
+                <!-- Logo & Brand -->
+                <a href="index.html" class="flex items-center gap-2.5 shrink-0">
                     <div
-                        class="font-display font-bold text-xs sm:text-sm md:text-base tracking-wider text-white flex items-center gap-2">
-                        <span class="truncate">PT. SAHABAT SEJAHTERA TEHNIK</span>
+                        class="bg-white p-1.5 rounded-lg shadow-inner flex items-center justify-center w-10 h-10 xl:w-11 xl:h-11 shrink-0">
+                        <img src="images/LOGO-SASET.png" alt="Logo PT Sahabat Sejahtera Tehnik SASET Techno"
+                            class="max-h-full max-w-full object-contain">
                     </div>
-                    <p class="font-mono text-[10px] sm:text-[11px] text-amber-400 tracking-wider truncate">
-                        SYSTEM INTEGRATOR &bull; SASET TECHNO
-                    </p>
-                </div>
-            </a>
+                    <div class="leading-tight">
+                        <span
+                            class="text-lg xl:text-xl font-black tracking-wider block text-orange-500 leading-none">SASET</span>
+                        <span
+                            class="text-[10px] xl:text-[11px] font-semibold tracking-normal xl:tracking-wider text-slate-300 whitespace-nowrap block mt-0.5">
+                            PT. SAHABAT SEJAHTERA TEHNIK
+                        </span>
+                    </div>
+                </a>
 
-            <!-- Desktop Navigation Links -->
-            <div class="hidden xl:flex items-center gap-1 bg-slate-950/70 p-1 rounded-xl border border-slate-800/90">
-                <a href="#simulasi-interaktif" data-nav="simulasi-interaktif"
-                    class="nav-sector-link px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white transition-all flex items-center gap-1.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
-                    <span>Simulasi Interaktif</span>
-                </a>
-                <a href="#katalog-solusi" data-nav="katalog-solusi"
-                    class="nav-sector-link px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white transition-all flex items-center gap-1.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
-                    <span>Katalog 13 Solusi</span>
-                </a>
-                <a href="#galeri-poster" data-nav="galeri-poster"
-                    class="nav-sector-link px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white transition-all flex items-center gap-1.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-teal-400"></span>
-                    <span>Galeri 14 Poster</span>
-                </a>
-                <a href="#matriks-perbandingan" data-nav="matriks-perbandingan"
-                    class="nav-sector-link px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white transition-all flex items-center gap-1.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-indigo-400"></span>
-                    <span>Matriks Perbandingan</span>
-                </a>
-                <a href="#konfigurator-brief" data-nav="konfigurator-brief"
-                    class="nav-sector-link px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white transition-all flex items-center gap-1.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-                    <span>Konfigurator Brief</span>
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-3 xl:gap-5 text-xs xl:text-sm font-medium">
+                    <a href="index.html#beranda"
+                        class="text-slate-200 hover:text-orange-400 py-1 whitespace-nowrap transition">Beranda</a>
+                    <a href="index.html#tentang"
+                        class="text-slate-200 hover:text-orange-400 py-1 whitespace-nowrap transition">Tentang Kami</a>
+                    <a href="index.html#produk"
+                        class="text-slate-200 hover:text-orange-400 py-1 whitespace-nowrap transition">Katalog
+                        Produk</a>
+                    <a href="solusi-teknologi.html"
+                        class="text-slate-200 hover:text-orange-400 py-1 whitespace-nowrap transition">Solusi
+                        Teknologi</a>
+                    <a href="layanan-engineering.html"
+                        class="text-orange-400 font-semibold border-b-2 border-orange-500 py-1 whitespace-nowrap transition">Layanan
+                        Engineering</a>
+                    <a href="index.html#portofolio"
+                        class="text-slate-200 hover:text-orange-400 py-1 whitespace-nowrap transition">Portofolio</a>
+                    <a href="index.html#legalitas"
+                        class="text-slate-200 hover:text-orange-400 py-1 whitespace-nowrap transition">Legalitas</a>
+                    <a href="index.html#kontak"
+                        class="text-slate-200 hover:text-orange-400 py-1 whitespace-nowrap transition">Kontak</a>
+                </nav>
+
+                <!-- CTA Button -->
+                <div class="hidden sm:flex items-center shrink-0">
+                    <a href="https://wa.me/6282383572008" target="_blank"
+                        class="bg-orange-600 hover:bg-orange-700 text-white px-3 xl:px-4 py-2 rounded-lg text-xs xl:text-sm font-bold transition shadow flex items-center gap-2 whitespace-nowrap">
+                        <i class="fa-brands fa-whatsapp text-base xl:text-lg"></i>
+                        <span>0823-8357-2008</span>
+                    </a>
+                </div>
+
+                <!-- Mobile & Tablet Menu Button -->
+                <div class="lg:hidden flex items-center shrink-0">
+                    <button id="menu-btn" aria-label="Buka Menu"
+                        class="text-slate-300 hover:text-white p-2 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile & Tablet Dropdown Menu -->
+        <div id="mobile-menu"
+            class="hidden lg:hidden bg-slate-800 px-4 pt-2 pb-4 space-y-1.5 border-t border-slate-700">
+            <a href="index.html#beranda" class="block py-2 text-slate-200 hover:text-orange-400">Beranda</a>
+            <a href="index.html#tentang" class="block py-2 text-slate-200 hover:text-orange-400">Tentang Kami</a>
+            <a href="index.html#produk" class="block py-2 text-slate-200 hover:text-orange-400">Katalog Produk</a>
+            <a href="solusi-teknologi.html" class="block py-2 text-slate-200 hover:text-orange-400">Solusi Teknologi</a>
+            <a href="layanan-engineering.html" class="block py-2 text-orange-400 font-semibold">Layanan Engineering</a>
+            <a href="index.html#portofolio" class="block py-2 text-slate-200 hover:text-orange-400">Portofolio</a>
+            <a href="index.html#legalitas" class="block py-2 text-slate-200 hover:text-orange-400">Legalitas</a>
+            <a href="index.html#kontak" class="block py-2 text-slate-200 hover:text-orange-400">Kontak</a>
+            <div class="pt-2 sm:hidden">
+                <a href="https://wa.me/6282383572008" target="_blank"
+                    class="w-full bg-orange-600 hover:bg-orange-700 text-white px-4 py-2.5 rounded-lg text-sm font-bold flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>0823-8357-2008</span>
                 </a>
             </div>
+        </div>
 
-            <!-- Telemetry Pill & Quick CTA -->
-            <div class="flex items-center gap-2.5 shrink-0">
-                <div
-                    class="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-900/95 border border-slate-800 font-mono text-[11px] text-slate-300">
+        <!-- Sub-Navigasi Cepat Internal Halaman Engineering -->
+        <div class="bg-slate-950/95 border-t border-slate-800/90">
+            <div
+                class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center justify-between gap-3 overflow-x-auto">
+                <div class="flex items-center gap-2 text-xs font-mono whitespace-nowrap">
+                    <a href="#simulasi-interaktif" data-nav="simulasi-interaktif"
+                        class="nav-sector-link px-2.5 py-1 rounded-lg text-slate-300 hover:text-white transition flex items-center gap-1.5">
+                        <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span> Simulasi Interaktif
+                    </a>
+                    <a href="#katalog-solusi" data-nav="katalog-solusi"
+                        class="nav-sector-link px-2.5 py-1 rounded-lg text-slate-300 hover:text-white transition flex items-center gap-1.5">
+                        <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span> Katalog 13 Solusi
+                    </a>
+                    <a href="#galeri-poster" data-nav="galeri-poster"
+                        class="nav-sector-link px-2.5 py-1 rounded-lg text-slate-300 hover:text-white transition flex items-center gap-1.5">
+                        <span class="w-1.5 h-1.5 rounded-full bg-teal-400"></span> Galeri 14 Poster
+                    </a>
+                    <a href="#matriks-perbandingan" data-nav="matriks-perbandingan"
+                        class="nav-sector-link px-2.5 py-1 rounded-lg text-slate-300 hover:text-white transition flex items-center gap-1.5">
+                        <span class="w-1.5 h-1.5 rounded-full bg-indigo-400"></span> Matriks Perbandingan
+                    </a>
+                    <a href="#konfigurator-brief" data-nav="konfigurator-brief"
+                        class="nav-sector-link px-2.5 py-1 rounded-lg text-slate-300 hover:text-white transition flex items-center gap-1.5">
+                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Konfigurator Brief
+                    </a>
+                </div>
+                <div class="hidden xl:flex items-center gap-2 font-mono text-[11px] text-slate-400 shrink-0">
                     <span class="relative w-2 h-2 rounded-full bg-emerald-400 live-dot"></span>
                     <span id="navActiveSectorLabel">13 SOLUSI AKTIF</span>
                 </div>
-                <a href="#konfigurator-brief"
-                    class="px-3.5 py-2 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 font-display font-bold text-xs tracking-wide uppercase transition-all shadow-lg shadow-amber-500/25">
-                    Buat Brief
-                </a>
             </div>
-        </nav>
-
-        <!-- Mobile & Tablet Quick Navigation Strip -->
-        <div
-            class="flex xl:hidden items-center justify-start md:justify-center gap-1.5 mt-2 overflow-x-auto pb-1 pointer-events-auto">
-            <a href="#simulasi-interaktif" data-nav="simulasi-interaktif"
-                class="nav-sector-link shrink-0 px-3 py-1.5 rounded-xl glass-panel text-[11px] font-mono text-slate-200 flex items-center gap-1.5">
-                <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span> Simulasi
-            </a>
-            <a href="#katalog-solusi" data-nav="katalog-solusi"
-                class="nav-sector-link shrink-0 px-3 py-1.5 rounded-xl glass-panel text-[11px] font-mono text-slate-200 flex items-center gap-1.5">
-                <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span> 13 Solusi
-            </a>
-            <a href="#galeri-poster" data-nav="galeri-poster"
-                class="nav-sector-link shrink-0 px-3 py-1.5 rounded-xl glass-panel text-[11px] font-mono text-slate-200 flex items-center gap-1.5">
-                <span class="w-1.5 h-1.5 rounded-full bg-teal-400"></span> 14 Poster
-            </a>
-            <a href="#matriks-perbandingan" data-nav="matriks-perbandingan"
-                class="nav-sector-link shrink-0 px-3 py-1.5 rounded-xl glass-panel text-[11px] font-mono text-slate-200 flex items-center gap-1.5">
-                <span class="w-1.5 h-1.5 rounded-full bg-indigo-400"></span> Matriks
-            </a>
-            <a href="#konfigurator-brief" data-nav="konfigurator-brief"
-                class="nav-sector-link shrink-0 px-3 py-1.5 rounded-xl glass-panel text-[11px] font-mono text-slate-200 flex items-center gap-1.5">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Konfigurator
-            </a>
         </div>
     </header>
 
@@ -330,7 +358,7 @@
         <!-- 1. HERO SECTION: TACTICAL COMMAND & INTEGRATED ARCHITECTURE HUB       -->
         <!-- ===================================================================== -->
         <section id="hero" data-sector="OVERVIEW // EKOSISTEM SASET TECHNO"
-            class="relative min-h-[92vh] flex flex-col justify-center pt-32 pb-16 px-4 sm:px-6 lg:px-8 overflow-hidden">
+            class="relative min-h-[92vh] flex flex-col justify-center pt-16 pb-16 px-4 sm:px-6 lg:px-8 overflow-hidden">
             <canvas id="heroNetworkCanvas"
                 class="absolute inset-0 w-full h-full pointer-events-none opacity-65"></canvas>
 
@@ -422,8 +450,7 @@
                                 <div class="flex items-center justify-between">
                                     <span class="font-mono text-xs font-bold text-cyan-400">02 // COMMAND CENTER,
                                         BROADCAST &amp; NOC</span>
-                                    <span
-                                        class="font-display font-bold text-lg text-white group-hover:text-cyan-300">03
+                                    <span class="font-display font-bold text-lg text-white group-hover:text-cyan-300">03
                                         Solusi</span>
                                 </div>
                                 <p class="text-xs text-slate-400 mt-1">Command Center IKN, Master Control TV &amp; NOC
@@ -435,8 +462,7 @@
                                 <div class="flex items-center justify-between">
                                     <span class="font-mono text-xs font-bold text-teal-400">03 // PENDIDIKAN VOKASI
                                         &amp; KAMPUS 4.0</span>
-                                    <span
-                                        class="font-display font-bold text-lg text-white group-hover:text-teal-300">02
+                                    <span class="font-display font-bold text-lg text-white group-hover:text-teal-300">02
                                         Solusi</span>
                                 </div>
                                 <p class="text-xs text-slate-400 mt-1">Lab Permesinan–Perbengkelan–Otomotif &amp; Smart
@@ -2899,6 +2925,13 @@
                 })();
             }
         });
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuBtn && mobileMenu) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
     </script>
 </body>
 
